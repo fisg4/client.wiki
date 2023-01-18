@@ -24,9 +24,7 @@ Teniendo en cuenta que la cuota del plan de precios seleccionado es de 50.000 em
 El número máximo de Reports aceptados es de ${50000 \over 30} = 1.666$ emails por día.
 * ¿Cuántos usuarios constantes se soporta como máximo al mes si cada uno reporta tres mensajes a la semana y son aceptados?
 
-Un mes tiene cuatro semanas, por lo tanto, cada usuario realizaría num peticiones = 4 × 3 × user, teniendo en cuenta que el límite es de 50.000 al mes.
- 
-${50000 \over (4×3)} = 4166$ users
+Un mes tiene cuatro semanas, por lo tanto, cada usuario realizaría num peticiones = 4 × 3 × user, teniendo en cuenta que el límite es de 50.000 al mes. Por lo tanto, ${50000 \over (4×3)} = 4166$ users.
 
 * ¿Cuál sería el incremento operacional al mes si es necesario gestionar 50.000 reportes aprobados a la semana?
 
@@ -77,11 +75,13 @@ Tras el análisis realizado a las infraestructuras necesarias para el desarrollo
 ### Cálculo del OpEX
 
 En base al estudio realizado anteriormente y teniendo en cuenta el valor actual de las aplicaciones externas contradas, el coste operacional de FastMusik mensualmente sería:
-	* SendGrid Essential 50k: $19.95 al mes.
-	* Spotify: Gratuito, tiene implicaciones en las funcionalidades.
-	* Github Team: $44 al año por cada usuario. De forma mensual, al menos durante un año sería de ${(8×44) \over 12} = $29.33$.
-	* Okteto: Gratuito.
-Por lo tanto, el uso de estas herramientas supondría un OpEx =19.95+29.33=$49,29. Sin embargo, es importante mencionar que el precio total puede variar dependiendo del número de usuarios, la duración o cambio del valor del servicio y cualquier otra necesidad específica, por lo que es recomendable verificar los términos y precios actualizados cada cierto tiempo.
+
+* SendGrid Essential 50k: $19.95 al mes.
+* Spotify: Gratuito, tiene implicaciones en las funcionalidades.
+* Github Team: 44 dólares al año por cada usuario. De forma mensual, al menos durante un año sería de ${(8×44) \over 12}$ = 29.33 dólares.
+* Okteto: Gratuito.
+
+Por lo tanto, el uso de estas herramientas supondría un OpEx = 19.95 + 29.33 = $49,29. Sin embargo, es importante mencionar que el precio total puede variar dependiendo del número de usuarios, la duración o cambio del valor del servicio y cualquier otra necesidad específica, por lo que es recomendable verificar los términos y precios actualizados cada cierto tiempo.
 
 ### Justificación del precio
 
